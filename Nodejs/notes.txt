@@ -1,0 +1,13 @@
+nodejs is just a runtime environment,not a framework and not a programming language,it has framework called express.js
+it has v8 engine, it helps runs the backend code in browser
+
+
+Node.js is an open-source, cross-platform JavaScript runtime used to run JavaScript outside a browser.
+
+Key features:
+
+Uses Google’s V8 JavaScript engine
+Runs JavaScript on servers, desktops, and command-line tools
+Supports asynchronous, event-driven programming
+Uses npm for installing libraries and dependencies
+Commonly used for REST APIs, real-time applications, microservices, and backend development

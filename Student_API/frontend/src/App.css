@@ -1,0 +1,98 @@
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(760px, calc(100% - 32px));
+  margin: 40px auto;
+  text-align: left;
+}
+
+.student-form {
+  display: grid;
+  gap: 12px;
+  max-width: 420px;
+  margin: 24px 0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.student-form label {
+  display: grid;
+  gap: 5px;
+}
+
+.student-form input,
+.student-form select,
+.student-form button,
+.list-heading button,
+.student-list button {
+  padding: 8px;
+  font: inherit;
+}
+
+.student-form button,
+.list-heading button,
+.student-list button {
+  cursor: pointer;
+}
+
+.list-heading,
+.student-list li,
+.student-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.student-list {
+  padding: 0;
+  list-style: none;
+}
+
+.student-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.student-image,
+.student-image-placeholder {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.student-image-placeholder {
+  display: grid;
+  place-items: center;
+  background: #e8edda;
+}
+
+.current-image {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.current-image img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.error {
+  color: #b42318;
+}
+
+@media (max-width: 520px) {
+  .student-list li {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
