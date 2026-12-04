@@ -8,3 +8,13 @@ const ai_rate_limitter=require("../middleware/rate_limit.middleware");
 router.post("/ask",auth_middleware,ai_rate_limitter,ask_ai);
 
 module.exports=router;
+
+
+
+
+
+
+
+
+
+
